@@ -2,8 +2,8 @@
   <title>Services | Luljeta Art</title>
 </svelte:head>
 
-<section class="max-w-7xl mx-auto px-6 py-16">
-  <h2 class="text-5xl font-display text-center mb-16">Unsere Dienstleistungen</h2>
+<section class="max-w-7xl mx-auto px-6 py-10">
+  <h2 class="text-5xl font-display text-center mb-10">Meine Leistungen</h2>
 
   <div class="grid md:grid-cols-2 gap-12">
     
@@ -30,7 +30,7 @@
       <div class="text-center space-y-4">
         <p class="text-xl font-bold">Bridal Package Deluxe</p>
         <p class="text-lg text-foreground/80">Hochzeitsfrisur & Make-up inklusive Probetermine für beide Leistungen.</p>
-        <p class="text-2xl font-display pt-4">250€</p>
+        <p class="text-2xl font-display pt-4">ab 250€</p>
       </div>
     </div>
   </div>

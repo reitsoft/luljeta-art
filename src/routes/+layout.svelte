@@ -21,9 +21,9 @@
     
     <div class="space-x-8 text-sm uppercase tracking-widest">
       <a href="/" class="hover:underline {isActive('/') ? 'font-bold' : ''}">Home</a>
-      <a href="/services" class="hover:underline {isActive('/services') ? 'font-bold' : ''}">Services</a>
-      <a href="/references" class="hover:underline {isActive('/references') ? 'font-bold' : ''}">References</a>
-      <a href="/contact" class="hover:underline {isActive('/contact') ? 'font-bold' : ''}">Contact</a>
+      <a href="/leistungen" class="hover:underline {isActive('/leistungen') ? 'font-bold' : ''}">Leistungen</a>
+      <a href="/referenzen" class="hover:underline {isActive('/referenzen') ? 'font-bold' : ''}">Referenzen</a>
+      <a href="/kontakt" class="hover:underline {isActive('/kontakt') ? 'font-bold' : ''}">Kontakt</a>
     </div>
   </nav>
 

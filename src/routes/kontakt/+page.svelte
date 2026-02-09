@@ -2,10 +2,10 @@
   <title>Kontakt | Luljeta Art</title>
 </svelte:head>
 
-<section class="max-w-7xl mx-auto px-6 py-16">
-  <h2 class="text-5xl font-display text-center mb-16">Kontakt</h2>
+<section class="max-w-7xl mx-auto px-6 py-10">
+  <h2 class="text-5xl font-display text-center mb-10">Kontakt</h2>
 
-  <div class="grid md:grid-cols-2 gap-16">
+  <div class="grid md:grid-cols-1 gap-16 w-[520px] mx-auto">
     
     <div class="border border-foreground/10 p-8">
       <h3 class="text-3xl font-display mb-8">Schreib uns</h3>
@@ -36,7 +36,7 @@
       </form>
     </div>
 
-    <div class="space-y-12">
+    <!-- <div class="space-y-12">
       <div>
         <h3 class="text-3xl font-display mb-6">Finde uns</h3>
         <p class="text-lg">
@@ -57,6 +57,6 @@
       <div class="w-full h-64 bg-gray-300 flex items-center justify-center text-foreground/50">
         [Google Map einbinden]
       </div>
-    </div>
+    </div> -->
   </div>
 </section>
