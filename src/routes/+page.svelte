@@ -11,8 +11,8 @@
     hairstyle and makeup
   </p>
 
-  <div class="w-full max-w-5xl h-96 bg-gray-300 mb-12 flex items-center justify-center text-foreground/50">
-    [Hier ästhetisches Foto einfügen]
+  <div class="w-full max-w-5xl h-96 mb-12 overflow-hidden rounded-lg">
+    <img src="/images/frau.jpg" alt="Luljeta" class="w-full h-full object-cover" />
   </div>
 
   <p class="max-w-2xl text-lg mb-10">
