@@ -1,0 +1,27 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+
+/* Schriftart einbinden */
+@font-face {
+  font-family: 'Ngetic';
+  src: url('/fonts/Ngetic.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+@layer base {
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: hsl(var(--foreground));
+    background: linear-gradient(135deg, #e8d5c4 0%, #d4c4b8 100%);
+  }
+}
+
+
+  /* Schriftart für Überschriften oder spezielle Elemente */
+  .font-display {
+    font-family: 'Ngetic', serif;
+  }
